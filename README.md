@@ -66,17 +66,45 @@
 
 Aliya Promotions & Loyalty provides a cloud‑based platform for businesses to create and manage promotions, loyalty programs, coupons, referrals, and gift cards. Integrated with existing checkout, booking and sales systems, it offers features such as targeted offers, customer segmentation, analytics, and AI‑driven agents. The service includes sandbox and paid plans, detailed API documentation, and developer resources for building custom integrations.
 
-**Areas:** Company
+**Areas:** Company · Promotions · Loyalty · API · Developer
 
 ## Aliya Promotions & Loyalty for developers on APIs.io
 
 Everything profiled for Aliya Promotions & Loyalty for developers is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aliyapromotions-com/](https://apis.io/providers/aliyapromotions-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- Aliya Promotions API — Aliya Promotions provides endpoints for sessions, coupons, loyalty points, referrals, and webhooks as described in the developer documentation.
+- [Aliya Promotions API](https://apis.io/apis/aliyapromotions-com/aliya-promotions-api/) — Aliya Promotions provides endpoints for sessions, coupons, loyalty points, referrals, and webhooks as described in the developer documentation.
+- [Aliya Promotions & Loyalty for developers API](https://apis.io/apis/aliyapromotions-com/aliyapromotions-com-api/) — Aliya Promotions & Loyalty for developers API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-26); not the…
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Aliyapromotions Com Webhooks](https://apis.io/asyncapis/aliyapromotions-com/aliyapromotions-com-webhooks/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aliya Promotions & Loyalty for developers API Rules](https://apis.io/rules/aliyapromotions-com/aliyapromotions-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Aliya Promotions & Loyalty for developers Authentication](https://apis.io/security/aliyapromotions-com/aliyapromotions-com-authentication/)
+- [Aliya Promotions & Loyalty for developers Domain Security](https://apis.io/security/aliyapromotions-com/aliyapromotions-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Aliya Promotions & Loyalty for developers Plans Pricing](https://apis.io/plans/aliyapromotions-com/aliyapromotions-com-plans-pricing/)
 
 ## Where to find this API
 
@@ -84,15 +112,70 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://aliyapromotions.com/)
 - [Documentation](https://www.aliyapromotions.com/developers/)
+- [Getting started](https://api.aliyapromotions.com/docs/guides/quick-start)
 - [API reference](https://api.aliyapromotions.com/docs/)
 - [Pricing](https://www.aliyapromotions.com/pricing/)
+- [Sign up](https://manage.aliyapromotions.com/sign-up?plan=sandbox&src=website)
 - [Terms of service](https://www.aliyapromotions.com/terms/)
 - [Privacy policy](https://www.aliyapromotions.com/privacy/)
+- [GitHub](https://github.com/aliyapromotions)
 - [Status](https://www.aliyapromotions.com/status/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/aliyapromotions-com/](https://apis.io/providers/aliyapromotions-com/).
+**Kin Score 54.1** — developing · rubric 0.43.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 47.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 51.2 |
+| Access clarity | 59.1 |
+
+**Agent readiness 45.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aliyapromotions-com/](https://apis.io/providers/aliyapromotions-com/).
 
 ## How this profile is made
 
